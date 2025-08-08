@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #000;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 20px;
+  text-align: center;
+  background: #121212;
+  border-radius: 16px;
+  color: white;
+}
+
+h1 {
+  font-size: 1.5em;
+  margin: 10px 0;
+}
+
+.logo {
+  width: 80px;
+  margin-top: 10px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.85; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.circles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.circle {
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 1em;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.circle:hover,
+.circle:active {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 4px 10px rgba(255,255,255,0.3);
+}
+
+.rojo { background: #e53935; }
+.violeta { background: #8e24aa; }
+.azul { background: #1e88e5; }
+.amarillo { background: #fdd835; color: #222; }
+.verde { background: #43a047; }
+.naranja { background: #fb8c00; color: #222; }
+
+.settings label {
+  display: block;
+  text-align: left;
+  margin: 5px 0 2px;
+  font-size: 0.9em;
+}
+
+.settings input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 1em;
+}
+
+.settings button {
+  padding: 10px 15px;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.settings button:hover {
+  background-color: #1565c0;
+}
